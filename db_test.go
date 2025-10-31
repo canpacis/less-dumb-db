@@ -5,7 +5,7 @@ import (
 	"log"
 	"testing"
 
-	"github.com/canpacis/db"
+	db "github.com/canpacis/less-dumb-db"
 )
 
 type User struct {
